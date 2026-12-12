@@ -13,11 +13,11 @@
     <ttl>60</ttl>
 
     <item>
-      <title>BBC News Bulletin — 2026-12-12 09:25 UTC</title>
+      <title>BBC News Bulletin — 2026-12-12 14:06 UTC</title>
       <description>Latest BBC News bulletin. Five minutes at top of hour recorded from https://stream.live.vc.bbcmedia.co.uk/bbc_world_service</description>
-      <enclosure url="https://petermosier.github.io/news-feeds/audio/bbc-latest.mp3?ts=1797067519" type="audio/mpeg" />
-      <guid isPermaLink="false">bbc-1797067519</guid>
-      <pubDate>Sat, 12 Dec 2026 09:25:19 +0000</pubDate>
+      <enclosure url="https://petermosier.github.io/news-feeds/audio/bbc-latest.mp3?ts=1797084397" type="audio/mpeg" />
+      <guid isPermaLink="false">bbc-1797084397</guid>
+      <pubDate>Sat, 12 Dec 2026 14:06:37 +0000</pubDate>
     </item>
 
   </channel>
