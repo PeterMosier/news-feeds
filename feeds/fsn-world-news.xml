@@ -13,11 +13,11 @@
     <ttl>60</ttl>
 
     <item>
-      <title>FSN World News — 2026-12-22 22:06 UTC</title>
+      <title>FSN World News — 2026-12-23 10:19 UTC</title>
       <description>Latest FSN World News bulletin.</description>
-      <enclosure url="https://petermosier.github.io/news-feeds/audio/fsn-latest.mp3?ts=1797977210" type="audio/mpeg" />
-      <guid isPermaLink="false">fsn-world-news-20261222-2206</guid>
-      <pubDate>Tue, 22 Dec 2026 22:06:50 -0000</pubDate>
+      <enclosure url="https://petermosier.github.io/news-feeds/audio/fsn-latest.mp3?ts=1798021198" type="audio/mpeg" />
+      <guid isPermaLink="false">fsn-world-news-20261223-1019</guid>
+      <pubDate>Wed, 23 Dec 2026 10:19:58 -0000</pubDate>
     </item>
 
   </channel>
